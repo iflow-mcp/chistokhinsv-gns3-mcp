@@ -3,7 +3,7 @@ requires = ["setuptools>=68.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "gns3-mcp"
+name = "iflow-mcp_chistokhinsv-gns3-mcp"
 version = "0.53.7"
 description = "GNS3 lab automation MCP server with AI agent integration"
 readme = "README.md"
